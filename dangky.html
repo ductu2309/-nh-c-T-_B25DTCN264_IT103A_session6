@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="dangky.css" />
+  </head>
+  <body class="tong">
+    <header class="tieude">
+      <h1 class="h1">Đăng ký lịch khám</h1>
+      <p class="vanban1">
+        <a href="Mini Project.html" class="link">Trang chủ</a>
+        <a href="dichvu.html" class="link">Dịch vụ</a>
+        <a href="dangky.html" class="link">Đăng ký lịch khám</a>
+      </p>
+    </header>
+    <main class="thanbai">
+      <nav class="dai">
+        <label for="name" class="mau1">Họ và tên</label>
+        <br />
+        <input
+          class="size"
+          type="text"
+          id="name"
+          name="Họ và tên"
+          placeholder="Nhập họ và tên"
+        />
+      </nav>
+      <nav class="dai">
+        <label for="email" class="mau1">Email</label>
+        <br />
+        <input
+          class="size"
+          type="email"
+          id="email"
+          name="Email"
+          placeholder="example@gmail.com"
+        />
+      </nav>
+      <nav class="dai">
+        <label for="phone" class="mau1">Số điện thoại</label>
+        <br />
+        <input type="tel" id="phone" name="SĐT" class="size" />
+      </nav>
+      <nav class="dai">
+        <label for="dịch vụ" class="mau1">Chọn dịch vụ</label>
+        <br />
+        <select name="dịch vụ" id="dịch vụ">
+          <option value="Khám răng tổng quát">Khám răng tổng quát</option>
+          <option value="Lấy cao răng">Lấy cao răng</option>
+          <option value="Tẩy trắng răng">Tẩy cao răng</option>
+          <option value="Niềng răng">Niềng răng</option>
+        </select>
+      </nav>
+      <nav class="dai">
+        <label for="date" class="mau1">Ngày khám</label>
+        <br />
+        <input type="date" id="date" name="ngày khám" />
+      </nav>
+      <nav class="dai">
+        <label for="ghi chú" class="mau1">Ghi chú thêm</label>
+        <br />
+        <textarea name="ghi chú" id="ghi chú">Yêu cầu thêm...</textarea>
+      </nav>
+      <button type="submit" class="nút">Gửi đăng ký</button>
+    </main>
+    <footer class="ketbai">
+      <p>&#169; 2026 Nha Khoa Chăm Sóc Nụ Cười Việt</p>
+      <p>Địa chỉ: 123 Đường Nụ Cười-Hotline:0900 000 000</p>
+    </footer>
+  </body>
+</html>

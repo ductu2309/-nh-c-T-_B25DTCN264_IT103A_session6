@@ -1,0 +1,55 @@
+.tong{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f0f9ff;
+}
+
+.gioithieu{
+    text-align: center;
+}
+
+.h1{
+    background-color: #ccfbf1;
+    color: #0f766e;
+    text-decoration: none;
+}
+
+.vanban1{
+    background-color: #e0f2fe;
+    color: #27aae3;
+    font-size: 25x;
+    font-weight: bold;
+    a:hover{
+    background-color: #0369b6;
+    color: white;
+    }
+}
+
+.link{
+    font-family: 'Times New Roman', Times, serif;
+    color: #5169a1;
+    margin: 3px;
+    font-size: 20px;
+}
+
+
+.gioithieu1{
+    background-color: #ffffff;
+}
+
+.h2{
+    color: #155e75;
+}
+.size{
+    font-size: 20px;
+}
+.vanban2{
+    line-height: 1.2;
+    margin: 0;
+}
+.gioithieu2{
+    background-color: #0f766e;
+    color: #ffffff;
+    text-align: center;
+    
+}
+

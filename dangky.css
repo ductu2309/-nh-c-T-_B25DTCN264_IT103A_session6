@@ -1,0 +1,55 @@
+.tong{
+    background-color: #f0f9ff;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.tieude{
+    .h1{
+        background-color: #ccfbf1;
+        color: #0f766e;
+    }
+    .vanban1{
+        background-color: #e0f2fe;
+    }
+    .link{
+        color: #0369a1;
+        font-size: 20px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+    a:hover{
+        background-color: blue;
+        color: white;  
+    }
+}
+.thanbai{
+    background-color: #f8fafc;
+    .mau1{
+        color: #134e4a;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    input:hover{
+        background-color: aquamarine;
+    }
+    .size{
+        width: 200px;
+        height: 20px;
+    }
+    .dai{
+        padding: 15px;
+    }
+}
+.nút{
+    background-color: #0ea5a4;
+    color: white;
+    border: 1;
+    width: 100px;
+    height: 30px;
+    font-weight: bold;
+    
+}
+.ketbai{
+    background-color: #0f766e;
+    color: white;
+}

@@ -1,0 +1,36 @@
+.tong{
+    background-color: #f0f9ff;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tong1{
+    text-align: center;
+
+    .h1{
+        background-color: #ccfbf1;
+        color: #0f766e;
+    }
+    .vanban1{
+        background-color: #e0f2fe;
+    }
+    .link{
+        color: #0369a1;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    a:hover{
+        background-color: blue;
+        color: white;
+    }
+}
+.tr1{
+    background-color: #bae6fd;
+    color: #075995;
+}
+.tr2:hover{
+    background-color: #bae6fd;
+}
+.tong3{
+    text-align: center;
+    background-color: #0f766e;
+    color: white;
+}
